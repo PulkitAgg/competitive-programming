@@ -97,7 +97,7 @@ Result `[0, 3, 1, 4]` – the **direct** road is not always the fastest (A→B 4
 |---|---|
 | All edges cost the same | **BFS** |
 | Costs differ, all ≥ 0 | **Dijkstra** |
-| **Negative** costs | **Bellman-Ford** |
+| **Negative** costs | **Bellman-Ford** ([intro](./bellman-ford.md)) |
 | "At most K stops / edges" | **Bellman-Ford with K+1 rounds** (LC 787) |
 | Path cost = **largest single step** | Dijkstra with `max` instead of `+` (LC 1631) |
 | "Minimum X such that a path exists" | **Binary search on X + DFS/BFS** (LC 1631, LC 778) |
